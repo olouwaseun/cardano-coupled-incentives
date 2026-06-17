@@ -1,0 +1,10 @@
+{
+  "window": "epochs 631-636",
+  "governance_actions": 29,
+  "dreps_voted_any": 323,
+  "dreps_voted_all": 26,
+  "dreps_full_rationale": 6,
+  "eligible_at_T10M": 3,
+  "snapshot_epoch": 637,
+  "cadcad_version": "0.5.3"
+}

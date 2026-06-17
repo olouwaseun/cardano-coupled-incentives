@@ -1,0 +1,6 @@
+cadCAD==0.5.3
+pandas
+numpy
+matplotlib
+jupyter
+requests
